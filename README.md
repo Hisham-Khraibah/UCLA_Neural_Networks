@@ -1,7 +1,7 @@
 # ucla_admission_neural_network
 This app has been built using Streamlit and deployed with Streamlit Community Cloud.
 
-
+https://khra0005-ucla-neural-networks.streamlit.app/
 
 This application predicts whether a student has a high chance of admission based on academic and profile characteristics using supervised machine learning (Neural Network). The goal is to help understand the key factors influencing graduate admissions.
 
