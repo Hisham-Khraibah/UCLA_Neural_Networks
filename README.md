@@ -48,6 +48,7 @@ These features are used to predict admission outcomes.
   * Confusion Matrix
 
 ## Project Structure
+```
 src/
 │
 ├── data/
@@ -66,6 +67,7 @@ src/
 main.py
 streamlit.py
 requirements.txt
+```
 
 ## Technologies Used
 * **Streamlit**: For building the web application.
